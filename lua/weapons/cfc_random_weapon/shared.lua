@@ -41,6 +41,8 @@ local function getCandidates()
     return candidates
 end
 
+local candidates
+
 function SWEP:Equip(owner)
     if not IsValid(owner) or not owner:IsPlayer() then return end
 
@@ -51,7 +53,9 @@ function SWEP:Equip(owner)
 
         if not IsValid(owner) or not owner:Alive() then return end
 
-        local candidates = getCandidates()
+        if not candidates then
+            candidates = getCandidates()
+        end
         if #candidates == 0 then return end
 
         local class = candidates[math.random(#candidates)]
