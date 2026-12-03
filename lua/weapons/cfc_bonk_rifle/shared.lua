@@ -10,7 +10,6 @@ SWEP.PrintName = "Bonk Rifle"
 SWEP.Category = "CFC"
 SWEP.Author = "Ze"
 SWEP.Instructions = "A scoped alternative to the Bonk Shotgun. Optimized for counter-sniping, anti-airborne personnel engagements, and combo attacks. Don't try this at close range."
-SWEP.parachuteDamage = 100
 
 SWEP.CFC_FirstTimeHints = {
     {
@@ -69,7 +68,7 @@ SWEP.CustomHoldType = {} -- Allows you to override any hold type animations with
 
 
 -- Weapon stats
-
+SWEP.parachuteDamage = 100
 SWEP.Firemode = 0 -- The default firemode, -1 = full-auto, 0 = semi-auto, >1 = burst fire
 
 SWEP.Primary = {
