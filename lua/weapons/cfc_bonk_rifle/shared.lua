@@ -10,6 +10,7 @@ SWEP.PrintName = "Bonk Rifle"
 SWEP.Category = "CFC"
 SWEP.Author = "Ze"
 SWEP.Instructions = "A scoped alternative to the Bonk Shotgun. Optimized for counter-sniping, anti-airborne personnel engagements, and combo attacks. Don't try this at close range."
+SWEP.parachuteDamage = 100
 
 SWEP.CFC_FirstTimeHints = {
     {
