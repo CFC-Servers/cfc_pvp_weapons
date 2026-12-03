@@ -31,7 +31,7 @@ SWEP.HoldType = "physgun" -- Default holdtype, you can find all the options here
 SWEP.CustomHoldType = {} -- Allows you to override any hold type animations with your own, uses [ACT_MP_STAND_IDLE] = ACT_HL2MP_IDLE_SHOTGUN formatting
 
 -- Weapon stats
-
+SWEP.parachuteDamage = 100
 SWEP.Firemode = 0 -- The default firemode, -1 = full-auto, 0 = semi-auto, >1 = burst fire
 
 SWEP.Primary = {
