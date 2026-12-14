@@ -23,7 +23,7 @@ SWEP.HoldType           = "rpg"
 SWEP.Primary.ClipSize        = 1
 SWEP.Primary.DefaultClip     = 1
 SWEP.Primary.Automatic       = false
-SWEP.Primary.Ammo1           = "RPG_Round"
+SWEP.Primary.Ammo            = "RPG_Round"
 
 SWEP.Secondary.ClipSize      = -1
 SWEP.Secondary.DefaultClip   = -1
